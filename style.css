@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: gilroy;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   color: #fff;
 }
 
@@ -12,6 +12,57 @@ html, body {
 }
 
 #page1{
+    height: 100vh;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#page1 h1{
+    font-size: 8vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 8vw;
+}
+
+#page1 h1 svg{
+    height: 6vw;
+    width: 6vw;
+    background-color: #0BA34E;
+    border-radius: 50%;
+}
+
+#page1 p{
+    text-align: center;
+    font-weight: 400;
+    margin-top: 4vh;
+}
+
+#page1 .servies-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#page1 .servies-box h4{
+    font-weight: 400;
+    font-size: 1vw;
+    text-transform: lowercase;
+    margin-top: 0.5vw;
+    padding: 5px 15px;
+    border: 1px solid #a5a5a5;
+    border-radius: 50px;
+}
+
+#page1 .servies-box h4:nth-child(3){
+    border: none;
+    padding:2px;
+}
+
+#page2{
     height: 100vh;
     width: 100%;
     background-color: #000;
