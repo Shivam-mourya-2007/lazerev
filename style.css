@@ -18,31 +18,39 @@ nav{
     width: 100%;
     padding: 2vw 10.4vw;
     justify-content: space-between;
+
 }
 
-nav h1 {
+nav h1{
     font-size: 1.6vw;
 }
-
-.navbar-section{
+ 
+.nav-part2{
     display: flex;
     gap: 2vw;
 }
 
-.navbar-section h4{
+.nav-part2 h4{
     font-size: 0.86vw;
     font-weight: 600;
     text-transform: uppercase;
+}
+
+nav:hover .nav-bottom{    
+    height: 100%;
+    bottom: -100%;
 }
 
 .nav-bottom{
     /* background-color: red; */
     height: 0%;
     position: absolute;
-    width: 79%;
+    width: 80%;
     bottom: 0%;
-    border: 2px solid #dadada;
+    border-bottom: 1px solid #dadada;
+    transition: all ease 0.6s;
 }
+
 
 #page1{
     height: 100vh;
@@ -74,13 +82,13 @@ nav h1 {
     margin-top: 4vh;
 }
 
-#page1 .servies-box{
+.servies-box{
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-#page1 .servies-box h4{
+.servies-box h4{
     font-weight: 400;
     font-size: 1vw;
     text-transform: lowercase;
@@ -90,7 +98,7 @@ nav h1 {
     border-radius: 50px;
 }
 
-#page1 .servies-box h4:nth-child(3){
+.servies-box h4:nth-last-child(2){
     border: none;
     padding:2px;
 }
