@@ -13,12 +13,16 @@ html, body {
 nav{
     position: fixed;
     /* background-color: red; */
-    width: 100%;
     display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 2vw 10.4vw;
     justify-content: space-between;
-    padding: 2vw 10vw;
 }
 
+nav h1 {
+    font-size: 1.6vw;
+}
 
 .navbar-section{
     display: flex;
@@ -26,11 +30,20 @@ nav{
 }
 
 .navbar-section h4{
-    padding-top: 0.5vw;
     font-size: 0.86vw;
     font-weight: 600;
     text-transform: uppercase;
 }
+
+.nav-bottom{
+    /* background-color: red; */
+    height: 0%;
+    position: absolute;
+    width: 79%;
+    bottom: 0%;
+    border: 2px solid #dadada;
+}
+
 #page1{
     height: 100vh;
     width: 100%;
