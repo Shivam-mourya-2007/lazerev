@@ -71,6 +71,23 @@ nav:hover .nav-bottom{
     opacity: 0;
 }
 
+nav button{
+    background-color: #0BA34E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85vw;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 12px 14px;
+    border-radius: 50px;
+    border: none;
+}
+
+nav button svg{
+    height: 0.8vw;
+    margin-left: 1.54vw;
+}
 #page1{
     height: 100vh;
     width: 100%;
