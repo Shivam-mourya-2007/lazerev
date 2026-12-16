@@ -37,8 +37,9 @@ nav h1{
 }
 
 nav:hover .nav-bottom{    
-    height: 100%;
-    bottom: -100%;
+    height: 150%;
+    bottom: -150%;
+    background-color: #111;
 }
 
 .nav-bottom{
@@ -49,13 +50,31 @@ nav:hover .nav-bottom{
     bottom: 0%;
     border-bottom: 1px solid #dadada;
     transition: all ease 0.6s;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 2vw 16.2vw;
 }
 
+.bottom-div{
+    margin-top: 2vw;
+}
+.bottom-div h5{
+    /* background-color: red; */
+    overflow: hidden;
+    margin-bottom: 0.5vw;
+}
+.bottom-div h5 span{
+    font-size: 0.8vw;
+    display: inline-block;
+    font-weight: 500;
+    opacity: 0;
+}
 
 #page1{
     height: 100vh;
     width: 100%;
-    background-color: #000;
+    background-color: #111;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -106,5 +125,5 @@ nav:hover .nav-bottom{
 #page2{
     height: 100vh;
     width: 100%;
-    background-color: #000;
+    background-color: #111;
 }
