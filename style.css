@@ -38,20 +38,20 @@ nav h1{
 }
 
 .nav-part2 h4{
-    font-size: 0.86vw;
+    font-size: clamp(13px, 0.9vw, 15px);
     font-weight: 600;
     text-transform: uppercase;
-    margin-bottom: 2.5vw;
+    margin-bottom: 1.5vw;
 }
 
 .nav-part2 h5{
-    margin-bottom: 1vw;
+    margin-bottom: 0.6vw;
     /* background-color: red; */
     display: none;
     overflow: hidden;
 }
 .nav-part2 h5 span{
-    font-size: 0.75vw;
+    font-size: clamp(13px, 0.9vw, 15px);
     font-weight: 400;
     transform: translateY(25px);
     display: inline-block;
