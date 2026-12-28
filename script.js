@@ -3,7 +3,7 @@ const nav = document.querySelector("nav");
 nav.addEventListener("mouseenter", function () {
   let tl = gsap.timeline();
   tl.to(".nav-bottom", {
-    height: "27vh",
+    height: "22vh",
     duration: 0.5,
   });
   tl.to(".nav-part2 h5", {
@@ -30,7 +30,7 @@ nav.addEventListener("mouseleave", function () {
 
   tl.to(".nav-part2 h5", {
     display: "none",
-    duration: 0.1,
+    duration: 0.2,
   });
 
   tl.to(".nav-bottom", {
