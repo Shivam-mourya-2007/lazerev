@@ -19,8 +19,8 @@ nav{
     width: 100%;
     padding: 2vw 10.4vw;
     justify-content: space-between;
-    /* background-color: #111;
-    z-index: 10; */
+    background-color: #111;
+    z-index: 10;
 
 }
 
@@ -48,10 +48,12 @@ nav h1{
     margin-bottom: 1vw;
     /* background-color: red; */
     display: none;
+    overflow: hidden;
 }
 .nav-part2 h5 span{
     font-size: 0.75vw;
     font-weight: 400;
+    transform: translateY(25px);
     display: inline-block;
 }
 
